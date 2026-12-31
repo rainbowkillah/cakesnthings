@@ -1,0 +1,14 @@
+{
+  "name": "cakesnthings",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cakes N Things responsive V1 static website scaffold",
+  "scripts": {
+    "test": "npm run test:static && npm run test:browser",
+    "test:static": "node --test tests/static.cjs",
+    "test:browser": "node --test tests/smoke.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
